@@ -24,3 +24,6 @@ adb install app/build/outputs/apk/debug/app-debug.apk
 3. For the darkest result, also turn your normal brightness all the way down.
 
 Needs Android 8.0 or later.
+
+## License
+MIT. See [LICENSE](LICENSE).
