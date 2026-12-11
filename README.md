@@ -1,4 +1,4 @@
-# Night Dim
+﻿# Night Dim
 
 A tiny Android app that adds a **Night Dim** button to the pull-down Quick Settings bar. Tap it to put a dark see-through layer over the whole screen. This makes the phone dimmer than the normal minimum brightness, which helps when you use it at night.
 
@@ -11,7 +11,7 @@ A tiny Android app that adds a **Night Dim** button to the pull-down Quick Setti
 Darkness stops at 80% because Android 12 and later block taps through overlays darker than that.
 
 ## Install
-Download `app-debug.apk` from the [latest release](../../releases/latest) and open it on your phone. Or build it yourself:
+Download `NightDim-1.0.apk` from the [latest release](../../releases/latest) and open it on your phone. Or build it yourself:
 
 ```
 ./gradlew assembleDebug
